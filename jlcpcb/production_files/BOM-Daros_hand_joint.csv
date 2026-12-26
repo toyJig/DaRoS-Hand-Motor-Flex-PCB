@@ -1,0 +1,10 @@
+Comment,Designator,Footprint,LCSC,Quantity
+100n,C2,C_0402_1005Metric,C52923,1
+1uF,C1,C_0402_1005Metric,C1525,1
+MA600GQE-0000-Z,U1,QFN-16_L3.0-W3.0-P0.50-BL-EP1.7_MPS,C18221548,1
+Conn_01x01,J1,SolderWire-0.1sqmm_1x01_D0.4mm_OD1mm,,1
+Conn_01x01,J6,SolderWire-0.1sqmm_1x01_D0.4mm_OD1mm,,1
+Conn_01x01,J4,SolderWire-0.1sqmm_1x01_D0.4mm_OD1mm,,1
+Conn_01x01,J5,SolderWire-0.1sqmm_1x01_D0.4mm_OD1mm,,1
+Conn_01x01,J3,SolderWire-0.1sqmm_1x01_D0.4mm_OD1mm,,1
+Conn_01x01,J2,SolderWire-0.1sqmm_1x01_D0.4mm_OD1mm,,1

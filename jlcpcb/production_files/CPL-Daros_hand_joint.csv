@@ -1,0 +1,10 @@
+Designator,Val,Package,Mid X,Mid Y,Rotation,Layer
+C1,1uF,C_0402_1005Metric,148.4,-128.52,180.0,top
+C2,100n,C_0402_1005Metric,150.4,-128.52,0.0,top
+J1,Conn_01x01,SolderWire-0.1sqmm_1x01_D0.4mm_OD1mm,150.7,-71.425,0.0,top
+J2,Conn_01x01,SolderWire-0.1sqmm_1x01_D0.4mm_OD1mm,155.9,-71.425,0.0,top
+J3,Conn_01x01,SolderWire-0.1sqmm_1x01_D0.4mm_OD1mm,148.1,-71.425,0.0,top
+J4,Conn_01x01,SolderWire-0.1sqmm_1x01_D0.4mm_OD1mm,145.5,-71.425,0.0,top
+J5,Conn_01x01,SolderWire-0.1sqmm_1x01_D0.4mm_OD1mm,153.3,-71.425,0.0,top
+J6,Conn_01x01,SolderWire-0.1sqmm_1x01_D0.4mm_OD1mm,142.9,-71.425,0.0,top
+U1,MA600GQE-0000-Z,QFN-16_L3.0-W3.0-P0.50-BL-EP1.7_MPS,149.4,-131.12,180.0,top
